@@ -1,3 +1,5 @@
+
+
 # PyTorch Lightning Guide
 
 The general pattern is that each loop (training, validation, test loop) has 3 methods:
@@ -43,7 +45,7 @@ The general pattern is that each loop (training, validation, test loop) has 3 me
 	 > Define Model Architecture 
  - **def forward(self,x)**
 	 > Forward pass our data
- - **def training_step(self, batch_idx): (REQUIRED)**
+ - **def training_step(self, batch, batch_idx): (REQUIRED)**
 	>  Parameters:
 	> - **batch**: The Output of your DataLoader. A tensor, tuple or list.
 	> - **batch_idx** (int): Integer displaying index of this batch
